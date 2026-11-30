@@ -22,12 +22,12 @@ Dashboard Preview:
 ---
 
 ## Project Overview
-Attrition is a corporate setup is one of the complex challenges that the people managers and the HRs personnel have to deal with. In this project, I built an interactive **Power BI executive dashboard** analyzing **1,480 employee records** to identify the core drivers of employee attrition across departments, job roles, salary slabs, tenure, and truning HR metrics into actionable retention strategies.
+Attrition is a corporate setup is one of the complex challenges that the people managers and the HRs personnel have to deal with. In this project, I built an interactive **Power BI executive dashboard** analyzing **1,480 employee records** to identify the core drivers of employee attrition across departments, job roles, salary slabs, tenure, and turning HR metrics into actionable retention strategies.
 
 ---
 
 ## Business Problem & Key Questions
-HR leadership needed clear visibility into where employee turnover was concentrated and which groups faced the highest retention risk. This dashboard answers four key question:
+HR leadership needed clear visibility into where employee turnover was concentrated and which groups faced the highest retention risk. This dashboard answers four key questions:
 1. What is the company's overall attrition count, attrition rate, and baseline employee profile (age, salary, tenure)?
 2. How strongly do monthly salary slabs affect employee exit rates?
 3. Which departments and specific job roles experience the highest exits and attrition rates?
@@ -64,7 +64,7 @@ Here are the DAX formulas created:
 
 // Attrition Count (Employees Who Left)
 Attrition Count = 
-SUMOF('Attrition Count (Conditional column)')
+SUM('Attrition Count (Conditional column)')
 
 // Attrition Rate (%)
 Attrition Rate = DIVIDE(
@@ -77,7 +77,7 @@ Attrition Rate = DIVIDE(
 
 ## Key Insights & Findings
 
-1. Out of **1,480** total employees, **238** left the company—resulting in an overall **Attrition Rate of [16%]** and **1,242** active staff.
+1. Out of **1,480** total employees, **238** left the company—resulting in an overall **Attrition Rate of 16%** and **1,242** active staff.
 3. **Research & Development** department recorded the highest total volume of exits with **133 employees**, and a **14% attrition rate**, while **Sales** department experienced the highest exit risk at **21% attrition rate** with **93 exits**
 4. There is **Early & Lower-Income Vulnerability** because exits is heavily concentrated among employees in their **first 1–2 years** with the company and particularly among lower monthly salary earners.
 5. Exits is also heavily concentrated in the lowest pay bracket earning **Up to $5K/month** accounted for **163 exits** which is **68.5%** of all company attrition, compared to just **49 exits** in the **$5K–$10K** bracket and **26 combined exits** above **$10K**.
